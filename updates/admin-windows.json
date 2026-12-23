@@ -1,7 +1,7 @@
 {
-  "version": "1.2.10",
-  "build": 29,
-  "installerUrl": "https://raw.githubusercontent.com/AbdulRehmanNazar/TailoDistribution/main/installers/Tailo%20Admin/windows/1.2.10/Tailo-Admin-Setup-v1.2.10.exe",
-  "sha256": "B752B43E4546B7ECCE47FF7BD66C9A7C04194CB3000ADFFAD79E6E08817B2207",
-  "releaseNotes": "Admin 1.2.10: inventory Excel import/export and auth session restore improvements."
+  "version": "1.2.11",
+  "build": 30,
+  "installerUrl": "https://raw.githubusercontent.com/AbdulRehmanNazar/TailoDistribution/main/installers/Tailo%20Admin/windows/1.2.11/Tailo-Admin-Setup-v1.2.11.exe",
+  "sha256": "FD6294D69B3021448B1FB59E2628E59C162513099125677F4AC7EA17294B563A",
+  "releaseNotes": "Admin 1.2.11: inventory colors are scoped by item code, grouped inventory is the default, and file pickers remember the last folder."
 }
