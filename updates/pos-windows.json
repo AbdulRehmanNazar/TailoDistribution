@@ -1,7 +1,7 @@
 {
-  "build": 24,
-  "installerUrl": "https://raw.githubusercontent.com/AbdulRehmanNazar/TailoDistribution/main/installers/Tailo%20POS/windows/1.2.5/Tailo-POS-Setup-v1.2.5.exe",
-  "sha256": "1d2ad65240c828871b22ed384f03cb9fd3b3f17c076828d0e7028de4fb6685b7",
-  "releaseNotes": "POS 1.2.5: shared inventory layout and navigation improvements.",
-  "version": "1.2.5"
+  "version": "1.2.6",
+  "build": 25,
+  "installerUrl": "https://raw.githubusercontent.com/AbdulRehmanNazar/TailoDistribution/main/installers/Tailo%20POS/windows/1.2.6/Tailo-POS-Setup-v1.2.6.exe",
+  "sha256": "878838B558EBB9E0B4BE4785F057083AC5F800A2748834ACC2724A7263DCC939",
+  "releaseNotes": "POS 1.2.6: multi-device session handling and current POS updates."
 }
